@@ -8,10 +8,10 @@ from pathlib import Path  # Help to access the files in a folder
 BASE = Path(__file__).parent # To get the path of parent folder
 
 # Download the model using joblib
-model = joblib.load(BASE/"Artifacts"/"model.joblib")
+model = joblib.load(BASE/"artifacts"/"model.joblib")
 
 # Download the scaler_data = scaler & cols_to_scale
-scaler_data = joblib.load(BASE/"Artifacts"/"scaler.joblib")
+scaler_data = joblib.load(BASE/"artifacts"/"scaler.joblib")
 
 scaler = scaler_data["scaler"]
 scale_cols = scaler_data["cols_to_scale"]
